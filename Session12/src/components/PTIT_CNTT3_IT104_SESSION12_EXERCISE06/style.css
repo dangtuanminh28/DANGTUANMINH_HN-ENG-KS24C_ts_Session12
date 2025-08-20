@@ -1,0 +1,48 @@
+/* Container */
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+
+/* Header */
+.header {
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Menu và Main */
+.content {
+    display: flex;
+    flex: 1;
+}
+
+/* Menu */
+.menu {
+    background-color: #1e3a8a;
+    color: white;
+    width: 20%;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Main */
+.main {
+    background-color: white;
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-left: 1px solid #ccc;
+    display: flex;
+    align-items: center;
+}
+
+/* Footer */
+.footer {
+    background-color: #d3d3d3;
+    text-align: center;
+    padding: 10px;
+}
